@@ -1,11 +1,10 @@
-
 <div align="center">
 
 # SkyFaLL-016
 
-**Independent Learner**
+**AI-Augmented Technologist**
 
-Exploring computer science, software development and backend engineering through practical projects and independent study.
+Exploring computer science, software engineering, artificial intelligence and computer systems through independent study and practical development.
 
 [Portfolio](https://sytharel.onrender.com/) ·
 [Repositories](https://github.com/SkyFaLL-016?tab=repositories)
@@ -16,14 +15,17 @@ Exploring computer science, software development and backend engineering through
 
 ## About
 
-I am an independent learner with an interest in computer science and its diverse applications. My current focus is on strengthening programming fundamentals, developing practical software solutions, and understanding the architecture behind modern web applications.
+I am a self-directed technology practitioner with an interest in computer science and its diverse applications. My work focuses on developing practical software, understanding system architecture, and exploring the technologies behind modern applications.
+
+Through independent projects, I have gained experience with full-stack development, backend services, relational databases, AI-powered systems, asynchronous programming, cloud deployment and Android application development.
 
 **Areas of Interest**
 
-- Software and application development
-- Backend engineering and web technologies
+- Software engineering and application development
+- Backend architecture and distributed systems
+- Artificial intelligence and intelligent agents
+- Cybersecurity, operating systems and computer systems
 - Computer science fundamentals and algorithms
-- Cybersecurity and computer systems
 - Robotics, embedded systems and IoT
 
 ## Technologies & Tools
@@ -46,19 +48,62 @@ I am an independent learner with an interest in computer science and its diverse
   <img src="https://skillicons.dev/icons?i=sqlite,postgres" alt="SQLite, PostgreSQL" />
 </p>
 
-**Development Tools**
+**Development Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Git, GitHub, VS Code, Linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,nodejs,androidstudio" alt="Git, GitHub, VS Code, Linux, Docker, Node.js, Android Studio" />
 </p>
+
+**Frameworks & Technologies**
+
+- Flask, SQLAlchemy, Alembic
+- discord.py, asyncio, WebRTC
+- Capacitor, Gradle, Android SDK
+- REST APIs, authentication and session management
+- PostgreSQL, Neon, cloud deployment
+- Git-based version control and automated testing
 
 ## Featured Projects
 
+### Vyla — AI-Powered Conversational Systems
+
+An experimental conversational AI system developed around persistent memory, adaptive personality, relationship dynamics and real-time interaction.
+
+The project includes an Instagram-based conversational agent and a separate live voice interaction system.
+
+**Key Features**
+- Persistent conversational memory and contextual recall
+- Adaptive personality, preferences and interaction patterns
+- Consent-aware memory management and user isolation
+- Real-time voice communication and audio processing
+- Asynchronous event handling and cloud-based persistence
+
+**Technologies:** Python, PostgreSQL, SQL, asyncio, WebRTC, AI APIs, Docker
+
+### Veltrix — Multipurpose Discord Bot
+
+A modular Discord application designed to support server management, moderation, utilities and extensible bot functionality.
+
+Built around an asynchronous architecture with persistent configuration, database-backed services and independently managed feature modules.
+
+**Key Features**
+- Modular extension and command architecture
+- Slash commands and configurable command prefixes
+- Per-server settings and module management
+- Persistent relational database storage
+- Centralized error handling and automated testing
+
+**Technologies:** Python, discord.py, asyncio, SQLAlchemy, Alembic, SQLite, PostgreSQL
+
 ### Daymark
 
-A productivity platform that brings task management, project organization, scheduling and note-taking into a unified workspace.
+A productivity platform combining task management, project organization, scheduling and note-taking within a unified workspace.
 
-**Technologies:** Python, Flask, SQLAlchemy, HTML, CSS, JavaScript
+Features database-backed task management, authentication, project organization and a responsive interface.
+
+The project also includes an Android application built using Capacitor, extending the web platform to mobile devices.
+
+**Technologies:** Python, Flask, SQLAlchemy, HTML, CSS, JavaScript, Capacitor, Android SDK, Gradle
 
 [Visit Website](https://daymark.runs-at.dev/)
 
@@ -66,13 +111,15 @@ A productivity platform that brings task management, project organization, sched
 
 A web application for writing, scheduling and securely sharing digital letters that become accessible at a designated future date and time.
 
-**Technologies:** Python, Flask, PostgreSQL, HTML, CSS, JavaScript
+Includes user authentication, email verification, password recovery, scheduled content unlocking, shareable links and access management.
+
+**Technologies:** Python, Flask, PostgreSQL, SQLAlchemy, HTML, CSS, JavaScript
 
 [Visit Website](https://openwhen.lives-on.dev/)
 
 ### SAMS — Student Application Management System
 
-A web platform for students to submit and track academic applications, and for administrators to review and manage admission decisions.
+A web platform for students to submit and track academic applications, and for administrators to review applications and manage admission decisions.
 
 **Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript
 
@@ -80,22 +127,24 @@ A web platform for students to submit and track academic applications, and for a
 
 ### Personal Portfolio
 
-A personal portfolio website showcasing my projects, technical interests and development journey, with a database-backed contact system.
+A personal portfolio website presenting projects, technical interests and development experience, with a database-backed contact system and responsive interface.
 
 **Technologies:** Python, Flask, PostgreSQL, HTML, CSS, JavaScript
 
 [Visit Website](https://sytharel.onrender.com/)
 
-## Current Learning
+## Current Learning & Exploration
 
 - Computer science fundamentals through CS50x
-- C and Python programming
-- JavaScript and asynchronous programming
-- Backend engineering and application architecture
-- Authentication and web application security
-- Relational databases and SQL
-- Cloud deployment and application hosting
-- Data structures and algorithms
+- C, Python and JavaScript programming
+- Data structures, algorithms and problem-solving
+- Backend engineering and software architecture
+- Asynchronous programming and concurrent systems
+- Artificial intelligence and conversational agents
+- Authentication, application security and cybersecurity
+- Relational databases, SQL and data persistence
+- Cloud infrastructure, containerization and deployment
+- Android development and operating system internals
 
 ---
 
