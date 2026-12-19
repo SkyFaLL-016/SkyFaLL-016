@@ -80,7 +80,7 @@ The project includes an Instagram-based conversational agent and a separate live
 
 **Technologies:** Python, PostgreSQL, SQL, asyncio, WebRTC, AI APIs, Docker
 
-[Try Vyla on Instagram](https://ig.me/j/fxFZdjAsMe9x4-RI/)
+[Try Vyla](https://ig.me/j/fxFZdjAsMe9x4-RI/)
 
 ### Veltrix — Multipurpose Discord Bot
 
@@ -97,7 +97,7 @@ Built around an asynchronous architecture with persistent configuration, databas
 
 **Technologies:** Python, discord.py, asyncio, SQLAlchemy, Alembic, SQLite, PostgreSQL
 
-[Join Veltrix's Discord Server](https://discord.gg/rNkUAZUFwh)
+[Explore Veltrix](https://discord.gg/rNkUAZUFwh)
 
 ### Daymark
 
